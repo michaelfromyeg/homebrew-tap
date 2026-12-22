@@ -2,28 +2,28 @@
 class Weft < Formula
   desc "Compile one agent plugin to every coding-agent harness"
   homepage "https://github.com/michaelfromyeg/weft"
-  version "2.3.0"
+  version "2.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/michaelfromyeg/weft/releases/download/v2.3.0/weft-2.3.0-darwin-arm64.tar.gz"
-      sha256 "0389baa2658c14d1d74ed253d75bceb1c72197af1c670d911e724ee71b9e6e98"
+      url "https://github.com/michaelfromyeg/weft/releases/download/v2.4.0/weft-2.4.0-darwin-arm64.tar.gz"
+      sha256 "e7966a479f5de5d5b8849de0df44971e50222f3f85925f5cd8f457a79a3f9f7a"
     end
     on_intel do
-      url "https://github.com/michaelfromyeg/weft/releases/download/v2.3.0/weft-2.3.0-darwin-x64.tar.gz"
-      sha256 "145ab4dd2cc239d9f4d02c19b1dbabeed7d0f39802ad51e192a1e683f6cece3c"
+      url "https://github.com/michaelfromyeg/weft/releases/download/v2.4.0/weft-2.4.0-darwin-x64.tar.gz"
+      sha256 "32fa85cb06de420fc5ce9fc3ae862f508d7fe917b92a142ccc5fd50041cc6b80"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/michaelfromyeg/weft/releases/download/v2.3.0/weft-2.3.0-linux-arm64.tar.gz"
-      sha256 "828060a630fd94bc151359a5fdce08acb21cc2ae6a154d1e42a9a4a63b8bf075"
+      url "https://github.com/michaelfromyeg/weft/releases/download/v2.4.0/weft-2.4.0-linux-arm64.tar.gz"
+      sha256 "8401fa4da28d131833a6ee9f6533ead8d3540b839acde60c590d39dfd37f9cbc"
     end
     on_intel do
-      url "https://github.com/michaelfromyeg/weft/releases/download/v2.3.0/weft-2.3.0-linux-x64.tar.gz"
-      sha256 "ebc4cf4faa6a69877a67b6c7202929ca88841a391cab3bc713234bf8187ff03e"
+      url "https://github.com/michaelfromyeg/weft/releases/download/v2.4.0/weft-2.4.0-linux-x64.tar.gz"
+      sha256 "c8accc8e127ae70c8a774283fb9171d2cfe2bf5451e2940c71d87ac3bf384c65"
     end
   end
 
