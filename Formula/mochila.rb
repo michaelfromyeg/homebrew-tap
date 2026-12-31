@@ -2,28 +2,28 @@
 class Mochila < Formula
   desc "Set up your coding agents once, in every one of them"
   homepage "https://github.com/michaelfromyeg/mochila"
-  version "3.1.0"
+  version "3.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/michaelfromyeg/mochila/releases/download/v3.1.0/mochila-3.1.0-darwin-arm64.tar.gz"
-      sha256 "b3fd290805f69552d244e11f3fa5fa0b210386f22fe8cba7d26813bf28675c16"
+      url "https://github.com/michaelfromyeg/mochila/releases/download/v3.1.1/mochila-3.1.1-darwin-arm64.tar.gz"
+      sha256 "bc9901a97591caa2870e2cddf21d9f61be343b3da32b150757e4d3e45c3d8947"
     end
     on_intel do
-      url "https://github.com/michaelfromyeg/mochila/releases/download/v3.1.0/mochila-3.1.0-darwin-x64.tar.gz"
-      sha256 "603d1525d420a8af012f3b06f1f53fd9897b13269a55cfb147fe5341c598c3bc"
+      url "https://github.com/michaelfromyeg/mochila/releases/download/v3.1.1/mochila-3.1.1-darwin-x64.tar.gz"
+      sha256 "ab4f087a9f5f0721ceabd9b588833bc1da8f43d91b15018a7637329cf63d4b37"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/michaelfromyeg/mochila/releases/download/v3.1.0/mochila-3.1.0-linux-arm64.tar.gz"
-      sha256 "9e93bc59888b6f8be505e48d5567e630dbc6be9b3b4edb7fcea663f532c10b44"
+      url "https://github.com/michaelfromyeg/mochila/releases/download/v3.1.1/mochila-3.1.1-linux-arm64.tar.gz"
+      sha256 "20dc7fa59697e2c8a97678fa32df43a98c6125346154e38f8a57ba974ddbf753"
     end
     on_intel do
-      url "https://github.com/michaelfromyeg/mochila/releases/download/v3.1.0/mochila-3.1.0-linux-x64.tar.gz"
-      sha256 "c119593edc487725aed1f5b1efa07cd871280451d5d5d6531c41de574d7e0478"
+      url "https://github.com/michaelfromyeg/mochila/releases/download/v3.1.1/mochila-3.1.1-linux-x64.tar.gz"
+      sha256 "125970ae136520226ddbcaa2cc90679bbdbe8dd6ba26aec16d9e78329657e0b8"
     end
   end
 
